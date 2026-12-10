@@ -1,4 +1,12 @@
 {
   "cleanUrls": true,
-  "redirects": [{ "source": "/", "destination": "/terms", "permanent": false }]
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/terms",
+      "permanent": false
+    }
+  ],
+  "buildCommand": "npm run build",
+  "outputDirectory": "public"
 }
